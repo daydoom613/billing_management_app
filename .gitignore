@@ -1,0 +1,64 @@
+# Ignore patterns for CoffeePOS project
+
+# Dependencies
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Build artifacts
+android/app/build/
+android/.gradle/
+build/
+dist/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+.project
+.classpath
+.c9/
+*.launch
+.settings/
+
+# Xcode
+ios/build/
+ios/Pods/
+*.pbxuser
+*.mode1v3
+*.mode2v3
+*.perspectivev3
+*.xcworkspace
+xcuserdata/
+*.moved-aside
+
+# Buck
+.buckd/
+*.keystore
+!debug.keystore
+
+# fastlane
+ios/fastlane/report.xml
+ios/fastlane/Preview.html
+ios/fastlane/screenshots
+ios/fastlane/test_output
+
+# Local environment variables
+.env
+.env.local
+
+# Temporary files
+*.tmp
+.react/
+.gradle/
+
+# Coverage
+coverage/
+.nyc_output/
+
+# Bundles
+*.jsbundle
